@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Poppins;
+}
+.bg-page
+{
+    background:linear-gradient(to right,#06509a,#afb9f2);
+}
+
+.nav-link.format
+{
+    font-size: 22px;
+    text-shadow: 5px 5px 5px  black;
+
+}
+.panel-bg
+{
+
+   
+    min-height: 400px;
+}
+
+.text-red
+{
+    color: red;
+}
+
+.text-center
+{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.big-text
+{
+    font-size: 42px;
+}
+
+.typewriter {
+    font-size: 3.2rem;
+    color: #06509a;
+    border-right: 3px solid #ff0000;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 3.5s steps(40, end) forwards, blink 1s step-end infinite;
+  }
+  
+
+
+
+
+
+/* Annimation */
+
+
+
+@keyframes typing {
+    from {
+      width: 0;
+    }
+    to {
+      width: 100%;
+    }
+  }
+  
+  @keyframes blink {
+    50% {
+      border-color: transparent;
+      color: #06509a;
+    }
+    100%
+    {
+        border-color: transparent;
+      color: #ff2302;
+    }
+  }
+  
+  @keyframes popIn {
+    0% {
+      transform: scale(0);
+      opacity: 0;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fillBar {
+    from {
+      width: 0;
+    }
+    to {
+      width: 100%;
+    }
+  }
+  
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+    animation-delay: 0.3s;
+  }
+  
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
